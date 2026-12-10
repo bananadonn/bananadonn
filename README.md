@@ -17,8 +17,9 @@ I was selected from 3,000+ applicants for the **Break Through Tech AI/ML Fellows
 ### 💼 Experience
 
 **Machine Learning Intern** — witOmni *(Aug 2026 – Present)*
-- Processing 500K+ rows of retail data with Pandas and K-means clustering, segmenting customers into 4 groups validated with silhouette scores
-- Collaborating with a 6-person team over GitHub and Colab, applying Agile practices to iterate on feature selection and model accuracy
+- Built a PyTorch multi-label neural network that predicts which of 27 NLP-generated product categories each customer will buy from next, outperforming a LightGBM baseline
+- Cleaned and engineered customer-level features from 500K+ retail transactions to power targeted marketing campaigns for witOmni's clients
+- Shipped a live customer-intelligence dashboard with a read-only MCP connector, working in a 6-person team over GitHub and Colab
 
 **AI/ML Fellow** — Break Through Tech, Cornell Tech *(May 2026 – Present)*
 - Selected from 3,000+ applicants for a year-long intensive on training and refining generative AI models
@@ -37,6 +38,41 @@ I was selected from 3,000+ applicants for the **Break Through Tech AI/ML Fellows
 ---
 
 ### ⭐ Featured Projects
+
+#### 📓 Ponder — RAG-Powered Journaling App
+**What I Did:** Built and launched a journaling app that turns your past entries into personal insights. Designed the full RAG pipeline: hybrid retrieval that combines structured filters with pgvector similarity search, HyDE to sharpen queries, and reciprocal rank fusion to rank results. Supports voice memos alongside written entries, with a Write/Reflect mode toggle in the UI.
+
+**Tools:** `React` `Vite` `TypeScript` `Supabase` `pgvector` `HyDE` `RRF`
+
+**Result:** A live app where every insight is grounded in your own past entries.
+
+🔗 [Live Site](https://ponder-indol.vercel.app/)
+
+---
+
+#### 🛍️ witOmni — Customer Intelligence for Smarter Marketing
+*Client project with witOmni through Break Through Tech AI Studio, 6-person team.*
+
+**What I Did:** Built the category-propensity model, a PyTorch multi-label neural net that predicts which product categories each customer is likely to buy from next (categories grouped from product descriptions with NLP). It beat our LightGBM baseline. I also built the live dashboard on top of the team's models, with customer segments, campaign strategies, and an MCP connector so any AI app can query the data.
+
+**Tools:** `Python` `PyTorch` `LightGBM` `sentence-transformers` `Pandas` `MCP`
+
+**Result:** A working tool that tells marketers who's coming back, what they'll buy, and who to target.
+
+🔗 [Live Demo](https://wit-omni-1-a-ai-powered-customer-in.vercel.app/)
+
+---
+
+#### 🛡️ ProxyMate — Security Proxy for LLM Apps
+**What I Did:** Built a proxy that sits between a company's AI apps and Azure OpenAI and stops prompt injection, jailbreaks, and secret leaks before they reach the model. Fine-tuned DeBERTa-v3 as a multi-label threat classifier on ~20K examples, added regex leak rules for keys, cards and SSNs, and logged every decision to a security dashboard. Apps connect by changing two environment variables.
+
+**Tools:** `Python` `FastAPI` `DeBERTa-v3` `Hugging Face` `Azure OpenAI` `Docker` `Azure Container Apps`
+
+**Result:** 95.75% accuracy on held-out data, 89.8% on outside datasets, and 0.1% false alarms on 13,933 everyday prompts. Deployed live on Azure.
+
+🔗 [View Project](https://github.com/bananadonn/ProxyMate)
+
+---
 
 #### 🤖 JumboVision — Real-Time Vision Assistant for the Visually Impaired
 *Team hackathon project — built with collaborators.*
@@ -67,9 +103,6 @@ I was selected from 3,000+ applicants for the **Break Through Tech AI/ML Fellows
 | Project | What it is |
 |---|---|
 | [AgentDaemon](https://github.com/bananadonn/AgentDaemon) | Local daemon giving an AI assistant secure access to a home PC: files, GPU, long-running processes |
-| [Ponder](https://github.com/bananadonn/Ponder) | Journaling app with a vector database for RAG-powered retrieval and reflection |
-| ProxyMate *(private)* | AI security proxy for LLM apps: traffic interception, logging, prompt-injection detection |
-| Witomni *(team project)* | ML models for marketing with the Cornell Tech fellowship team |
 
 ---
 
@@ -87,6 +120,9 @@ I was selected from 3,000+ applicants for the **Break Through Tech AI/ML Fellows
 
 | Project | Description | Stack |
 |---|---|---|
+| [Ponder](https://ponder-indol.vercel.app/) | RAG-powered journaling app with voice memos | React, TypeScript, Supabase, pgvector |
+| [witOmni](https://wit-omni-1-a-ai-powered-customer-in.vercel.app/) | Customer intelligence dashboard and purchase prediction models | PyTorch, Python, MCP |
+| [ProxyMate](https://github.com/bananadonn/ProxyMate) | Security proxy that blocks prompt attacks and data leaks for LLM apps | FastAPI, DeBERTa-v3, Azure |
 | [JumboVision](https://github.com/DKAT-9/JumboVision) | Real-time object detection & TTS accessibility tool | Next.js, FastAPI, YOLOv8 |
 | [CipherVault](https://github.com/bananadonn/CipherVault) | CLI password manager with AES-256-GCM encryption | Python |
 | [Talking-Stick-Bot](https://github.com/bananadonn/Talking-Stick-Bot) | Discord bot for admin-moderated voice channel discussions | Node.js, discord.js |
@@ -105,5 +141,5 @@ I was selected from 3,000+ applicants for the **Break Through Tech AI/ML Fellows
 
 ### ⚡ Fun Fact
 
-I go to a college best known for criminal justice and criminology — and ended up writing encryption algorithms and threat intelligence pipelines. Closer to the same thing than you'd think.
+I recently got into chess, and my go-to opening is the London System. Same setup almost every game, and I still find new ways to mess it up.
 
