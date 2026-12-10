@@ -98,14 +98,6 @@ I was selected from 3,000+ applicants for the **Break Through Tech AI/ML Fellows
 
 ---
 
-### 🚧 In Progress
-
-| Project | What it is |
-|---|---|
-| [AgentDaemon](https://github.com/bananadonn/AgentDaemon) | Local daemon giving an AI assistant secure access to a home PC: files, GPU, long-running processes |
-
----
-
 ### 🛠️ Tech Stack
 
 <div align="center">
@@ -141,5 +133,5 @@ I was selected from 3,000+ applicants for the **Break Through Tech AI/ML Fellows
 
 ### ⚡ Fun Fact
 
-I recently got into chess, and my go-to opening is the London System. Same setup almost every game, and I still find new ways to mess it up.
+I recently got into chess, and my go-to opening is the London System.
 
