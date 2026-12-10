@@ -16,6 +16,11 @@ I was selected from 3,000+ applicants for the **Break Through Tech AI/ML Fellows
 
 ### 💼 Experience
 
+**AI Engineering Intern** — Corgi, YC-backed AI insurance startup *(Fall 2026 – Present)*
+- Sourced a $300K B2B deal by automating daily BDR call lists from ~7,000 pension fund records, ranking contacts and filtering do-not-call numbers in a TypeScript/Node.js pipeline on GCP
+- Caught 6 high-severity bugs in an institutional investor database by building a parallel-agent Claude Code skill running 228 edge-case tests, then patched the worst, which could have let AI assistants add do-not-email contacts to outreach lists
+- Built a task management MVP in 2 days by orchestrating parallel AI coding agents, with 383 automated tests and AI persona testing through Playwright MCP
+
 **Machine Learning Intern** — witOmni *(Aug 2026 – Present)*
 - Built a PyTorch multi-label neural network that predicts which of 27 NLP-generated product categories each customer will buy from next, outperforming a LightGBM baseline
 - Cleaned and engineered customer-level features from 500K+ retail transactions to power targeted marketing campaigns for witOmni's clients
